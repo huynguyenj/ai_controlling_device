@@ -5,12 +5,11 @@ Danh sách việc theo từng giai đoạn. Nguồn duy nhất cho biết việc
 ## Vị trí hiện tại
 
 - **Giai đoạn:** 0
-- **Việc lớn đang làm:** 0.2
-- **Việc tiếp theo:** 0.2.2
+- **Việc lớn đang làm:** 0.3, chưa bắt đầu
+- **Việc tiếp theo:** 0.3.1
 - **Đang vướng:** không
 - **Bàn giao cho phiên sau:**
-  - 0.2.2 đọc từ máy: Windows 11 Home, i7-12700H, RAM 16 GB, RTX 3050 Laptop 4 GB VRAM. Chờ chủ dự án xác nhận.
-  - 0.2.3 đã chốt 10 lệnh tạm thời trong `docs/ARCHITECTURE.md`, còn thiếu 3 cách nói cho mỗi lệnh.
+  - 0.2.3 còn chờ chủ dự án quyết định trong `docs/COMMAND.md`: lệnh 7b "mở tệp" (mới, ngoài 10 lệnh) và câu "cho máy ngủ" ở lệnh 9.
   - 0.2.4 đã chốt câu gọi, câu chào mặc định trong `docs/VOICE_INTERACTION.md`, tên gọi là Huy.
 
 AI cập nhật mục này mỗi khi xong một việc lớn hoặc khi dừng giữa chừng. "Bàn giao" tối đa 3 dòng: nhánh đang làm, file đang dở, điều phiên sau cần biết. Ghi đè nội dung cũ, không cộng dồn.
@@ -83,12 +82,12 @@ Mẫu: `- [ ] L1 Mô tả lỗi (liên quan 2.4.1) — fix/actions-open-wrong-ap
   - [x] 0.1.2 👤 Tạo commit đầu tiên trên `master` và đẩy lên remote, theo `docs/GIT_SETUP.md`
   - [x] 0.1.3 👤 Kiểm tra hook chặn được `git commit --dry-run` khi đang ở `master`
   - [x] 0.1.4 👤 Kiểm tra hook chặn đọc file bí mật bằng `.env` giả, theo `docs/SECRETS_SETUP.md`
-- [ ] **0.2 Chốt thông tin đầu vào** 👤
+- [x] **0.2 Chốt thông tin đầu vào** 👤
   - [x] 0.2.1 👤 Cài Python 3.13
-  - [ ] 0.2.2 👤 Cung cấp cấu hình máy: phiên bản Windows, CPU, RAM, GPU và VRAM
-  - [ ] 0.2.3 👤 Chốt 10 lệnh, mỗi lệnh 3 cách nói
-  - [ ] 0.2.4 👤 Chốt danh sách câu gọi và câu chào
-  - [ ] 0.2.5 👤 Cài ActivityWatch, loại trừ ứng dụng nhạy cảm
+  - [x] 0.2.2 👤 Cung cấp cấu hình máy: phiên bản Windows, CPU, RAM, GPU và VRAM — Windows 11 Home 64-bit, i7-12700H, 16 GB, RTX 3050 Laptop 4 GB
+  - [x] 0.2.3 👤 Chốt 10 lệnh, mỗi lệnh 3 cách nói — tạm chốt trong `docs/COMMAND.md`, vài lệnh mới có 1-2 cách nói
+  - [x] 0.2.4 👤 Chốt danh sách câu gọi và câu chào
+  - [x] 0.2.5 👤 Cài ActivityWatch, loại trừ ứng dụng nhạy cảm — bản 0.14.5, không lưu tiêu đề cửa sổ
 - [ ] **0.3 Dựng khung dự án** — `chore/project-setup-skeleton`
   - [ ] 0.3.1 Tạo `pyproject.toml` và `uv.lock`, giới hạn Python `>=3.13,<3.14`
   - [ ] 0.3.2 Cấu hình ruff và pytest theo `CODE_STYLE.md`
