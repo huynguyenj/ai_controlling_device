@@ -56,6 +56,7 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 | Xem việc cần làm, tick tiến độ, ghi lỗi | `PROGRESS.md` |
 | Tạo mô-đun, nối các mô-đun, chạy song song, xử lý lỗi, khởi động và tắt, thêm hành động, làm `habits` | `docs/ARCHITECTURE.md` |
 | Cài, gọi hoặc thay thư viện, model, dịch vụ | `docs/TECH_STACK.md` |
+| Cài lại hoặc ghi cách cài thư viện, công cụ, model, dịch vụ bên thứ ba | `docs/SETUP.md` |
 | Câu gọi, câu chào, phiên trò chuyện, hỏi lại, giọng đọc, cửa sổ hiển thị | `docs/VOICE_INTERACTION.md` |
 | Xem hoặc sửa danh sách lệnh và các cách nói | `docs/COMMAND.md` |
 | Tạo, chuyển hoặc tách file, thư mục | `docs/PROJECT_STRUCTURE.md` |
@@ -108,6 +109,10 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 - Không dùng preset `transcribe` của viet-asr vì nó bật TEN-VAD. Xem cách khởi tạo trong `docs/TECH_STACK.md`.
 - Ứng dụng đóng gói phải kèm file giấy phép và để PySide6, pynput ở dạng thay thế được (LGPL). Rà lại thành phần TEN-VAD nằm trong gói viet-asr trước khi phân phối.
 - TTS chỉ dùng giọng dựng sẵn, không nhân bản giọng người khác khi chưa có đồng ý.
+
+**Cài đặt bên thứ ba**
+- Mỗi khi tải hoặc cài thư viện, công cụ, model hay dịch vụ bên thứ ba, phải ghi cách cài và thiết lập vào `docs/SETUP.md` theo mẫu trong file đó. Chưa ghi thì việc đó chưa được tick.
+- Subagent cài thêm thứ gì thì báo lại các bước, phiên chính kiểm tra rồi ghi.
 
 **Git và thay đổi**
 - Chỉ phiên chính được commit, push, tick `PROGRESS.md` và sửa file md hướng dẫn. Subagent không được làm các việc này.
