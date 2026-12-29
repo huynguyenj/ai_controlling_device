@@ -5,9 +5,9 @@ Danh sách việc theo từng giai đoạn. Nguồn duy nhất cho biết việc
 ## Vị trí hiện tại
 
 - **Giai đoạn:** 0
-- **Việc lớn đang làm:** 0.1
-- **Việc tiếp theo:** 0.1.4
-- **Đang vướng:** 0.1.1 đến 0.1.3 đã kiểm tra đạt, chờ chủ dự án xác nhận để tick. 0.1.4 chờ file bí mật giả
+- **Việc lớn đang làm:** 0.2
+- **Việc tiếp theo:** 0.2.2
+- **Đang vướng:** không
 - **Bàn giao cho phiên sau:**
   - 0.2.2 đọc từ máy: Windows 11 Home, i7-12700H, RAM 16 GB, RTX 3050 Laptop 4 GB VRAM. Chờ chủ dự án xác nhận.
   - 0.2.3 đã chốt 10 lệnh tạm thời trong `docs/ARCHITECTURE.md`, còn thiếu 3 cách nói cho mỗi lệnh.
@@ -78,11 +78,11 @@ Mẫu: `- [ ] L1 Mô tả lỗi (liên quan 2.4.1) — fix/actions-open-wrong-ap
 
 **Đọc trước:** `docs/PROJECT_STRUCTURE.md`, `docs/TECH_STACK.md`
 
-- [ ] **0.1 Tạo kho Git** 👤
-  - [ ] 0.1.1 👤 Đặt bộ file hướng dẫn vào thư mục gốc
-  - [ ] 0.1.2 👤 Tạo commit đầu tiên trên `master` và đẩy lên remote, theo `docs/GIT_SETUP.md`
-  - [ ] 0.1.3 👤 Kiểm tra hook chặn được `git commit --dry-run` khi đang ở `master`
-  - [ ] 0.1.4 👤 Kiểm tra hook chặn đọc file bí mật bằng `.env` giả, theo `docs/SECRETS_SETUP.md`
+- [x] **0.1 Tạo kho Git** 👤
+  - [x] 0.1.1 👤 Đặt bộ file hướng dẫn vào thư mục gốc
+  - [x] 0.1.2 👤 Tạo commit đầu tiên trên `master` và đẩy lên remote, theo `docs/GIT_SETUP.md`
+  - [x] 0.1.3 👤 Kiểm tra hook chặn được `git commit --dry-run` khi đang ở `master`
+  - [x] 0.1.4 👤 Kiểm tra hook chặn đọc file bí mật bằng `.env` giả, theo `docs/SECRETS_SETUP.md`
 - [ ] **0.2 Chốt thông tin đầu vào** 👤
   - [x] 0.2.1 👤 Cài Python 3.13
   - [ ] 0.2.2 👤 Cung cấp cấu hình máy: phiên bản Windows, CPU, RAM, GPU và VRAM
