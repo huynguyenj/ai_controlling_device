@@ -57,6 +57,7 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 | Tạo mô-đun, nối các mô-đun, chạy song song, xử lý lỗi, khởi động và tắt, thêm hành động, làm `habits` | `docs/ARCHITECTURE.md` |
 | Cài, gọi hoặc thay thư viện, model, dịch vụ | `docs/TECH_STACK.md` |
 | Câu gọi, câu chào, phiên trò chuyện, hỏi lại, giọng đọc, cửa sổ hiển thị | `docs/VOICE_INTERACTION.md` |
+| Xem hoặc sửa danh sách lệnh và các cách nói | `docs/COMMAND.md` |
 | Tạo, chuyển hoặc tách file, thư mục | `docs/PROJECT_STRUCTURE.md` |
 | Chủ dự án muốn thêm, bỏ, đổi điều khác với file md | `docs/CHANGE_PROCESS.md` |
 | Giao việc cho subagent, nhận kết quả từ subagent | `docs/SUBAGENTS.md` |
@@ -117,5 +118,4 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 
 - Đang ở giai đoạn nào, việc nào đã xong: xem `PROGRESS.md`.
 - Đã có: `prototype/router.py`, bản thử nhận câu gọi và khớp 10 lệnh, kèm test. Chưa có phần nào khác. Khi dựng dự án, tách file này vào `src/assistant/router/` theo `docs/PROJECT_STRUCTURE.md`, chuyển các danh sách sang `config/`, rồi xóa thư mục `prototype/`.
-- Giả định, chưa xác nhận: máy chạy Windows 10/11 64-bit.
-- Chưa biết: CPU, RAM, GPU/VRAM, danh sách 10 lệnh chính thức. Hỏi chủ dự án khi công việc phụ thuộc vào các thông tin này.
+- Cấu hình máy của chủ dự án: xem việc 0.2.2 trong `PROGRESS.md`.
