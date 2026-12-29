@@ -7,7 +7,7 @@ Dành cho chủ dự án, AI không cần đọc khi làm việc hằng ngày. `
 - `.claude/hooks/protect_main.py` đọc mọi lệnh Bash và PowerShell trước khi chạy. Nó chặn commit khi đang ở nhánh chính, chặn mọi cách push khác dạng `git push -u origin <nhánh đang đứng>`, và hiện hộp hỏi cho các việc "Phải hỏi" trong `GIT_WORKFLOW.md`.
 - `.claude/settings.json` bật hook này. Cần có Python trong PATH. Hook lỗi thì lệnh bị chặn, không được cho qua.
 
-Kiểm tra sau khi cài, khi đang ở nhánh chính: bảo Claude Code chạy `git commit --dry-run` và `git push --dry-run origin main`. Cả hai phải bị chặn.
+Kiểm tra sau khi cài, khi đang ở nhánh chính: bảo Claude Code chạy `git commit --dry-run` và `git push --dry-run origin master`. Cả hai phải bị chặn.
 
 Hook chặn được nhầm lẫn thông thường, không phải hàng rào tuyệt đối. Ví dụ, một script tự gọi Git bên trong thì hook không thấy.
 
@@ -22,10 +22,10 @@ AI dùng chung tài khoản Git với chủ dự án, nên GitHub không phân b
 Nhánh chính phải có ít nhất một commit trước khi AI tạo nhánh. Chủ dự án tự chạy trong terminal, không qua Claude Code:
 
 ```bash
-git init -b main
+git init -b master
 git add .gitignore .claude docs prototype CLAUDE.md CODE_STYLE.md GIT_WORKFLOW.md DIAGRAMS.md PROGRESS.md
 git status                     # xem lại danh sách trước khi commit
 git commit -m "chore(project): khởi tạo dự án"
 git remote add origin <địa chỉ kho>
-git push -u origin main
+git push -u origin master
 ```

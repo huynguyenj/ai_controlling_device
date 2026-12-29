@@ -2,7 +2,7 @@
 
 Áp dụng cho mọi thay đổi trong dự án. "AI" là Claude Code hoặc bất kỳ công cụ AI nào khác. "Chủ dự án" là người duy nhất quản lý nhánh chính.
 
-**Nhánh chính** là `main` hoặc `master`, tùy tên mà kho đang dùng. Các lệnh mẫu bên dưới dùng `main`, đổi thành `master` nếu cần.
+**Nhánh chính** là `master`. Hook vẫn chặn cả tên `main` để phòng nhầm lẫn.
 
 ## 1. Ba quy tắc không được vi phạm
 
@@ -21,7 +21,7 @@ Nếu chủ dự án yêu cầu điều trái với quy tắc 1, AI nhắc lại
 | Commit trên nhánh chức năng ở máy | Được, sau khi kiểm tra đạt |
 | Push lên nhánh chức năng | **Phải hỏi** |
 | Tạo pull request | **Phải hỏi** |
-| Gộp `origin/main` vào nhánh chức năng để cập nhật | **Phải hỏi** |
+| Gộp `origin/master` vào nhánh chức năng để cập nhật | **Phải hỏi** |
 | `rebase`, `reset`, `commit --amend`, xóa nhánh chức năng | **Phải hỏi**, nói rõ sẽ mất gì |
 | Commit, merge, rebase, reset, pull hay push trên nhánh chính | **Cấm** |
 | Merge pull request | **Cấm** |
@@ -73,10 +73,10 @@ Ví dụ: `feature/actions-open-app`
 ```bash
 git status                     # phải sạch, nếu không thì xem mục bàn giao hoặc hỏi chủ dự án
 git fetch origin
-git switch --no-track -c feature/actions-open-app origin/main
+git switch --no-track -c feature/actions-open-app origin/master
 ```
 
-`--no-track` là bắt buộc. Thiếu nó, nhánh mới sẽ theo dõi `origin/main`, và một lệnh push sai có thể nhắm vào nhánh chính.
+`--no-track` là bắt buộc. Thiếu nó, nhánh mới sẽ theo dõi `origin/master`, và một lệnh push sai có thể nhắm vào nhánh chính.
 
 Trước khi tạo, AI báo tên nhánh và việc sẽ làm. Nếu việc đó đã có nhánh, tiếp tục trên nhánh cũ.
 
@@ -89,7 +89,7 @@ Viết code rồi chạy danh sách kiểm tra trong `CODE_STYLE.md`. **Chưa đ
 Trước **mỗi** commit, kiểm tra đang ở đúng nhánh:
 
 ```bash
-git branch --show-current      # nếu là main hoặc master: DỪNG
+git branch --show-current      # nếu là master: DỪNG
 git add <từng file cụ thể>     # không dùng git add . hay git add -A
 git diff --staged              # xem lại đúng những gì sẽ commit
 git commit -m "feat(actions): mở ứng dụng trong danh sách cho phép"
@@ -148,7 +148,7 @@ Chủ dự án tự xem và merge, trên GitHub hoặc bằng lệnh. Sau khi me
 |---|---|
 | Đang đứng ở nhánh chính và có thay đổi do AI vừa tạo, chưa commit | Tạo nhánh mới bằng `git switch -c <tên nhánh>`, thay đổi sẽ đi theo. Báo lại. |
 | Đã lỡ commit lên nhánh chính ở máy | Dừng ngay, không tự `reset`. Báo mã commit và đề xuất cách sửa để chủ dự án chạy. |
-| Nhánh chính có thay đổi mới | Báo và hỏi có gộp `origin/main` vào nhánh chức năng không. |
+| Nhánh chính có thay đổi mới | Báo và hỏi có gộp `origin/master` vào nhánh chức năng không. |
 | Xung đột khi gộp | Liệt kê file và nêu hai phía khác nhau ở đâu. Chỉ tự sửa khi ý định hai bên rõ ràng, còn lại thì hỏi. |
 | Phát hiện lỗi ngoài phạm vi nhánh | Không sửa luôn. Báo và đề xuất một nhánh `fix/...` riêng. |
 | Chức năng cần code từ nhánh chưa merge | Hỏi: đợi merge, hay tạo nhánh mới từ nhánh đó. |

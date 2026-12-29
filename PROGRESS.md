@@ -6,8 +6,8 @@ Danh sách việc theo từng giai đoạn. Nguồn duy nhất cho biết việc
 
 - **Giai đoạn:** 0
 - **Việc lớn đang làm:** 0.1
-- **Việc tiếp theo:** 0.1.2
-- **Đang vướng:** chờ chủ dự án tạo kho Git và commit đầu tiên theo `docs/GIT_SETUP.md`
+- **Việc tiếp theo:** 0.1.4
+- **Đang vướng:** 0.1.1 đến 0.1.3 đã kiểm tra đạt, chờ chủ dự án xác nhận để tick. 0.1.4 chờ file bí mật giả
 - **Bàn giao cho phiên sau:**
   - 0.2.2 đọc từ máy: Windows 11 Home, i7-12700H, RAM 16 GB, RTX 3050 Laptop 4 GB VRAM. Chờ chủ dự án xác nhận.
   - 0.2.3 đã chốt 10 lệnh tạm thời trong `docs/ARCHITECTURE.md`, còn thiếu 3 cách nói cho mỗi lệnh.
@@ -80,8 +80,8 @@ Mẫu: `- [ ] L1 Mô tả lỗi (liên quan 2.4.1) — fix/actions-open-wrong-ap
 
 - [ ] **0.1 Tạo kho Git** 👤
   - [ ] 0.1.1 👤 Đặt bộ file hướng dẫn vào thư mục gốc
-  - [ ] 0.1.2 👤 Tạo commit đầu tiên trên `main` và đẩy lên remote, theo `docs/GIT_SETUP.md`
-  - [ ] 0.1.3 👤 Kiểm tra hook chặn được `git commit --dry-run` khi đang ở `main`
+  - [ ] 0.1.2 👤 Tạo commit đầu tiên trên `master` và đẩy lên remote, theo `docs/GIT_SETUP.md`
+  - [ ] 0.1.3 👤 Kiểm tra hook chặn được `git commit --dry-run` khi đang ở `master`
   - [ ] 0.1.4 👤 Kiểm tra hook chặn đọc file bí mật bằng `.env` giả, theo `docs/SECRETS_SETUP.md`
 - [ ] **0.2 Chốt thông tin đầu vào** 👤
   - [x] 0.2.1 👤 Cài Python 3.13
