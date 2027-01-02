@@ -122,5 +122,5 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 ## Trạng thái hiện tại
 
 - Đang ở giai đoạn nào, việc nào đã xong: xem `PROGRESS.md`.
-- Đã có: `prototype/router.py`, bản thử nhận câu gọi và khớp 10 lệnh, kèm test. Chưa có phần nào khác. Khi dựng dự án, tách file này vào `src/assistant/router/` theo `docs/PROJECT_STRUCTURE.md`, chuyển các danh sách sang `config/`, rồi xóa thư mục `prototype/`.
+- Đã có: `prototype/router.py`, bản thử nhận câu gọi và khớp 10 lệnh, kèm test, và khung dự án chưa có chức năng nào. Khi làm việc 2.2, tách file này vào `src/assistant/router/` theo `docs/PROJECT_STRUCTURE.md`, chuyển các danh sách sang `config/`, rồi xóa thư mục `prototype/`.
 - Cấu hình máy của chủ dự án: xem việc 0.2.2 trong `PROGRESS.md`.

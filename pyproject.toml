@@ -1,0 +1,36 @@
+[project]
+name = "assistant"
+version = "0.1.0"
+requires-python = ">=3.13, < 3.14"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.11.22,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "I",          # lỗi cơ bản, thứ tự import
+    "N",                    # quy tắc đặt tên
+    "ANN",                  # khai báo kiểu
+    "B", "SIM", "UP",       # lỗi dễ gặp, code rườm rà, cú pháp cũ
+    "C90",                  # độ phức tạp
+    "ERA",                  # code cũ bị comment
+    "BLE", "S110",          # bắt lỗi quá rộng, nuốt lỗi
+    "S602", "S604", "S605", # chạy lệnh qua shell
+    "T20",                  # dùng print
+]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+[tool.pytest.ini_options]
+testpaths = ["tests"]
