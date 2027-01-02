@@ -57,7 +57,7 @@ Bộ nhớ đệm là nơi uv giữ các gói đã tải, để lần sau cài l
 ## Khung dự án Python
 
 - **Dùng cho:** toàn bộ dự án, việc 0.3
-- **Phiên bản:** ruff 0.17.8, pytest 9.2.0, ngày 02/01/2027
+- **Phiên bản:** ruff 0.17.8, pytest 9.2.0, pydantic 2.14.4, ngày 02/01/2027
 - **Cần có trước:** Python 3.13, uv
 - **Cần mạng khi chạy:** không. Chỉ cần mạng khi cài thư viện.
 
@@ -71,11 +71,13 @@ Bộ nhớ đệm là nơi uv giữ các gói đã tải, để lần sau cài l
 | `src/assistant/` | Code của ứng dụng | Có |
 | `src/assistant/__init__.py` | Cho Python biết thư mục này là một gói, để viết được `import assistant` | Có |
 | `config/` | Cài đặt người dùng sửa tay được, tách khỏi code | Có |
-| `config/settings.toml` | Cài đặt chung, hiện có tên người dùng để trợ lý chào | Có |
+| `config/settings.toml` | Cài đặt chung: tên người dùng để trợ lý chào, mức log và thư mục chứa log | Có |
+| `logs/` | Log của ứng dụng, tự tạo khi chạy. Đổi nơi lưu ở mục `[log]` trong `config/settings.toml` | Không |
 | `tests/` | Các bài kiểm tra tự động | Có |
 | `tests/__init__.py` | Để các file test trùng tên ở thư mục khác nhau không bị lẫn | Có |
 | `tests/test_config_files.py` | Kiểm tra mọi file trong `config/` viết đúng cú pháp TOML | Có |
 | `tests/test_import_rules.py` | Báo lỗi khi code import trái quy tắc trong `docs/PROJECT_STRUCTURE.md` | Có |
+| pydantic | Kiểm tra giá trị trong `config/` có hợp lệ không. Cài bằng `uv add pydantic`, đi kèm ứng dụng | Ghi trong `pyproject.toml` |
 | ruff | Soát lỗi code và kiểm tra định dạng. Chỉ dùng khi phát triển | Ghi trong `pyproject.toml` |
 | pytest | Chạy các bài kiểm tra trong `tests/`. Chỉ dùng khi phát triển | Ghi trong `pyproject.toml` |
 
