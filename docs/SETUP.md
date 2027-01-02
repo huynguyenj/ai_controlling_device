@@ -57,7 +57,7 @@ Bộ nhớ đệm là nơi uv giữ các gói đã tải, để lần sau cài l
 ## Khung dự án Python
 
 - **Dùng cho:** toàn bộ dự án, việc 0.3
-- **Phiên bản:** ruff 0.17.8, pytest 9.2.0, pydantic 2.14.4, ngày 02/01/2027
+- **Phiên bản:** ruff 0.17.8, pytest 9.2.0, pydantic 2.14.4, sounddevice 0.5.6, numpy 2.6.0, ngày 02/01/2027
 - **Cần có trước:** Python 3.13, uv
 - **Cần mạng khi chạy:** không. Chỉ cần mạng khi cài thư viện.
 
@@ -71,13 +71,15 @@ Bộ nhớ đệm là nơi uv giữ các gói đã tải, để lần sau cài l
 | `src/assistant/` | Code của ứng dụng | Có |
 | `src/assistant/__init__.py` | Cho Python biết thư mục này là một gói, để viết được `import assistant` | Có |
 | `config/` | Cài đặt người dùng sửa tay được, tách khỏi code | Có |
-| `config/settings.toml` | Cài đặt chung: tên người dùng để trợ lý chào, mức log và thư mục chứa log | Có |
+| `config/settings.toml` | Cài đặt chung: tên người dùng để trợ lý chào, mức log, thư mục chứa log và micro | Có |
 | `logs/` | Log của ứng dụng, tự tạo khi chạy. Đổi nơi lưu ở mục `[log]` trong `config/settings.toml` | Không |
 | `tests/` | Các bài kiểm tra tự động | Có |
 | `tests/__init__.py` | Để các file test trùng tên ở thư mục khác nhau không bị lẫn | Có |
 | `tests/test_config_files.py` | Kiểm tra mọi file trong `config/` viết đúng cú pháp TOML | Có |
 | `tests/test_import_rules.py` | Báo lỗi khi code import trái quy tắc trong `docs/PROJECT_STRUCTURE.md` | Có |
 | pydantic | Kiểm tra giá trị trong `config/` có hợp lệ không. Cài bằng `uv add pydantic`, đi kèm ứng dụng | Ghi trong `pyproject.toml` |
+| sounddevice | Thu âm từ micro và phát ra loa. Cài bằng `uv add sounddevice numpy`, đi kèm ứng dụng | Ghi trong `pyproject.toml` |
+| numpy | Chứa âm thanh dưới dạng mảng số, `sounddevice` cần nó để trả về đoạn vừa thu. Đi kèm ứng dụng | Ghi trong `pyproject.toml` |
 | ruff | Soát lỗi code và kiểm tra định dạng. Chỉ dùng khi phát triển | Ghi trong `pyproject.toml` |
 | pytest | Chạy các bài kiểm tra trong `tests/`. Chỉ dùng khi phát triển | Ghi trong `pyproject.toml` |
 
@@ -159,6 +161,17 @@ testpaths = ["tests"]
 ### Gỡ bỏ (chưa thử)
 
 Xóa thư mục `.venv`. Code và cấu hình không bị ảnh hưởng, tạo lại bằng `uv sync`.
+
+## Micro
+
+- **Dùng cho:** `audio`, từ việc 0.5
+- **Thiết lập trong Windows:** `Win + I` → System → Sound → Input → chọn micro, kéo **Input volume** lên khoảng 80-100. Để mức thấp thì tiếng thu được quá nhỏ.
+- **Thiết lập trong ứng dụng:** `microphone` ở mục `[audio]` trong `config/settings.toml`. Để trống là dùng micro mặc định của Windows, hoặc ghi một phần tên micro.
+- **Kiểm tra:** lệnh dưới thu 5 giây rồi phát lại, không lưu file. `select_microphone('')` là chọn micro mặc định, `abs(a).max()` là mức to nhất của đoạn vừa thu.
+  ```powershell
+  uv run python -c "from assistant.audio import *; m = select_microphone('', list_microphones()); print('Noi di:', m.name); a = record_audio(m, 5); print('Muc to nhat:', abs(a).max()); play_audio(a, SAMPLE_RATE_HZ)"
+  ```
+  Mức to nhất nên từ 0.1 tới 0.9. Gần 0 là không thu được tiếng, bằng 1.0 là bị rè. Đo ngày 02/01/2027: trước khi chỉnh 0.05, sau khi chỉnh 0.58 và nghe rõ.
 
 ## ActivityWatch
 

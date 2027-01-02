@@ -24,6 +24,11 @@ class UserSettings(_Settings):
     name: str = Field(min_length=1)
 
 
+class AudioSettings(_Settings):
+    # Một phần của tên micro. Chuỗi rỗng nghĩa là dùng micro mặc định của Windows.
+    microphone: str
+
+
 class LogSettings(_Settings):
     level: LogLevel
     # Đường dẫn tương đối được tính từ thư mục gốc của ứng dụng.
@@ -35,3 +40,4 @@ class AppSettings(_Settings):
 
     user: UserSettings
     log: LogSettings
+    audio: AudioSettings

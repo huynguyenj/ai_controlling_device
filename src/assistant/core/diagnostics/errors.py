@@ -11,3 +11,7 @@ class AssistantError(Exception):
 
 class ConfigError(AssistantError):
     """Cấu hình thiếu hoặc sai. Nội dung lỗi viết cho người dùng đọc và tự sửa được."""
+
+
+class AudioDeviceError(AssistantError):
+    """Ko dùng được micro hoặc loa"""

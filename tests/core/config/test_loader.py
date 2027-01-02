@@ -17,6 +17,8 @@ name = "Huy"
 [log]
 level = "INFO"
 folder = "logs"
+[audio]
+microphone = ""
 """
 
 
