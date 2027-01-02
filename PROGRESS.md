@@ -5,8 +5,8 @@ Danh sách việc theo từng giai đoạn. Nguồn duy nhất cho biết việc
 ## Vị trí hiện tại
 
 - **Giai đoạn:** 0
-- **Việc lớn đang làm:** 0.4, chưa bắt đầu
-- **Việc tiếp theo:** 0.4.1
+- **Việc lớn đang làm:** 0.5, chưa bắt đầu
+- **Việc tiếp theo:** 0.5.1
 - **Đang vướng:** không
 - **Bàn giao cho phiên sau:**
   - 0.2.3 còn chờ chủ dự án quyết định trong `docs/COMMAND.md`: lệnh 7b "mở tệp" (mới, ngoài 10 lệnh) và câu "cho máy ngủ" ở lệnh 9.
@@ -93,9 +93,9 @@ Mẫu: `- [ ] L1 Mô tả lỗi (liên quan 2.4.1) — fix/actions-open-wrong-ap
   - [x] 0.3.2 Cấu hình ruff và pytest theo `CODE_STYLE.md`
   - [x] 0.3.3 Tạo `src/assistant`, `config`, `tests` ở mức tối thiểu, có một test chạy được
   - [x] 0.3.4 Test tự động kiểm tra quy tắc import trong `docs/PROJECT_STRUCTURE.md`
-- [ ] **0.4 Phần dùng chung** — `feature/core-config-logging`
-  - [ ] 0.4.1 Đọc file cấu hình TOML và báo lỗi dễ hiểu khi sai
-  - [ ] 0.4.2 Thiết lập log, các lớp lỗi của dự án
+- [x] **0.4 Phần dùng chung** — `feature/core-config-logging`
+  - [x] 0.4.1 Đọc file cấu hình TOML và báo lỗi dễ hiểu khi sai
+  - [x] 0.4.2 Thiết lập log, các lớp lỗi của dự án
 - [ ] **0.5 Thu âm thử** — `feature/audio-microphone-recording`
   - [ ] 0.5.1 Chọn micro, thu âm 16 kHz mono
   - [ ] 0.5.2 Phát lại đoạn vừa thu

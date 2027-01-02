@@ -2,3 +2,10 @@
 [user]
 # Tên trợ lý dùng khi chào.
 name = "Huy"
+
+# Log ghi lại hoạt động của ứng dụng để tìm nguyên nhân khi có lỗi.
+[log]
+# Mức chi tiết, từ nhiều tới ít: DEBUG, INFO, WARNING, ERROR.
+level = "INFO"
+# Thư mục chứa log, tính từ thư mục gốc của ứng dụng. Ghi được cả đường dẫn đầy đủ.
+folder = "logs"
