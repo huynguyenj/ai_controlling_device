@@ -1,0 +1,1 @@
+"""Thu âm từ micro."""

@@ -9,3 +9,6 @@ name = "Huy"
 level = "INFO"
 # Thư mục chứa log, tính từ thư mục gốc của ứng dụng. Ghi được cả đường dẫn đầy đủ.
 folder = "logs"
+[audio]
+# Tên micro, chỉ cần ghi một phần, ví dụ "C-Media". Để trống thì dùng micro mặc định của Windows.
+microphone = ""
