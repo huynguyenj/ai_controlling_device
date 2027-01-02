@@ -59,6 +59,7 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 | Cài lại hoặc ghi cách cài thư viện, công cụ, model, dịch vụ bên thứ ba | `docs/SETUP.md` |
 | Câu gọi, câu chào, phiên trò chuyện, hỏi lại, giọng đọc, cửa sổ hiển thị | `docs/VOICE_INTERACTION.md` |
 | Xem hoặc sửa danh sách lệnh và các cách nói | `docs/COMMAND.md` |
+| Hiểu hoặc ghi lại kỹ thuật, thuật toán, phép tính, ngưỡng số | `docs/TECHNIQUES.md` (mục lục), rồi đúng file trong `docs/techniques/` |
 | Tạo, chuyển hoặc tách file, thư mục | `docs/PROJECT_STRUCTURE.md` |
 | Chủ dự án muốn thêm, bỏ, đổi điều khác với file md | `docs/CHANGE_PROCESS.md` |
 | Giao việc cho subagent, nhận kết quả từ subagent | `docs/SUBAGENTS.md` |
@@ -113,6 +114,9 @@ File này chỉ giữ những điều luôn phải nhớ. Chi tiết nằm ở c
 **Cài đặt bên thứ ba**
 - Mỗi khi tải hoặc cài thư viện, công cụ, model hay dịch vụ bên thứ ba, phải ghi cách cài và thiết lập vào `docs/SETUP.md` theo mẫu trong file đó. Chưa ghi thì việc đó chưa được tick.
 - Subagent cài thêm thứ gì thì báo lại các bước, phiên chính kiểm tra rồi ghi.
+
+**Kỹ thuật và phép tính**
+- Mỗi khi code dùng kỹ thuật, thuật toán, công thức hay ngưỡng số không hiển nhiên, phải giải thích trong một file riêng ở `docs/techniques/<chức năng>/` và thêm vào mục lục `docs/TECHNIQUES.md`, theo mẫu trong file mục lục, cùng nhánh với code. Chưa ghi thì việc đó chưa được tick.
 
 **Git và thay đổi**
 - Chỉ phiên chính được commit, push, tick `PROGRESS.md` và sửa file md hướng dẫn. Subagent không được làm các việc này.

@@ -6,7 +6,8 @@ Cây thư mục, cách chia và quy tắc import. Đọc trước khi tạo, chu
 
 ```
 src/assistant/   # mỗi mô-đun là một thư mục, bên trong chia thư mục nhỏ theo nhóm việc, xem bên dưới
-docs/            # tài liệu cho từng chủ đề, docs/diagrams/ chứa sơ đồ
+docs/            # tài liệu cho từng chủ đề, docs/diagrams/ chứa sơ đồ,
+                 # docs/techniques/ giải thích kỹ thuật, mỗi kỹ thuật một file
 config/          # ứng dụng, thư mục, mẫu câu, tên gọi khác
 tests/           # cùng cấu trúc với src/assistant
 tests/voice/     # 100 câu ghi âm thử, không commit
